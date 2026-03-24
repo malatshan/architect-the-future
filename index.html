@@ -25,7 +25,7 @@ html,body{height:100%;overflow:hidden;background:var(--bg);color:var(--tx);font-
 .SL-title{font-size:18px;font-weight:500;color:var(--wh);margin-bottom:10px;line-height:1.3}
 .SL-svg{flex:1;display:flex;align-items:center;justify-content:center}
 .SL-svg svg{width:100%;height:auto;max-height:100%}
-/* Takeaway boxes - MUCH LARGER + cooler */
+/* Takeaway boxes */
 .tb{padding:14px 16px;background:linear-gradient(135deg,rgba(19,20,28,.9),rgba(26,27,36,.9));border:1px solid rgba(74,144,217,.12);border-radius:10px;opacity:0;transform:translateX(12px);transition:opacity .4s,transform .4s;position:relative;overflow:hidden}
 .tb::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:3px 0 0 3px}
 .tb:nth-child(1)::before{background:var(--blue)}
@@ -155,15 +155,258 @@ table.TB{width:100%;border-collapse:separate;border-spacing:0;font-size:13px}
 <div class="cover-c"><div class="c-logo">INSCEND <em>AI</em></div><div class="c-t">Architect<br>the <span>Future</span></div><div class="c-s">A practical framework for leading your organization from automation to orchestration.</div></div></div>
 <!-- ===== P2 AGENDA ===== -->
 <div class="Z agenda P" data-i="1">
-<div class="ag-c"><div class="ag-l">Today's discussion</div><div class="ag-q">The companies that will define the next decade aren't just using AI.<br><strong>They're being reshaped by it.</strong></div><div class="ag-d"></div><div class="ag-h">Four stages. One framework. Your roadmap.</div></div></div>
+<div class="ag-c"><div class="ag-l">Today's discussion</div><div class="ag-q">The companies that will define the next decade aren’t just using AI.<br><strong>They’re being reshaped by it.</strong></div><div class="ag-d"></div><div class="ag-h">Four stages. One framework. Your roadmap.</div></div></div>
 <!-- ===== P3 OVERVIEW ===== -->
 <div class="Z P" data-i="2">
 <div class="ki" style="color:var(--blue)">The journey</div>
 <div class="st" style="font-size:clamp(30px,4.5vw,46px)">Four stages of <span style="color:var(--blue)">AI maturity</span></div>
 <div class="sd">Each stage builds on the last. The question is not which to choose, but where you are today and what you are building toward.</div>
 <div class="og">
-<div class="oc" onclick="go(3)"><div class="on_">01</div><div class="oh">Single task</div><div class="od">One AI takes over one repetitive job. A human still reviews every output and makes the call.</div><div class="ol">Level 0 to 1 \u00b7 Prompt chaining + Routing</div></div>
-<div class="oc" onclick="go(4)"><div class="on_">02</div><div class="oh">Complex workflow</div><div class="od">One AI manages a multi-step process, reading, reasoning, deciding, and acting.</div><div class="ol">Level 2 \u00b7 Tool use + Planning + Human in loop</div></div>
-<div class="oc" onclick="go(5)"><div class="on_">03</div><div class="oh">Multi-agent team</div><div class="od">Specialized agents collaborate, passing context to each other automatically.</div><div class="ol">Level 3 \u00b7 Multi-agent + A2A communication</div></div>
-<div class="oc" onclick="go(6)"><div class="on_">04</div><div class="oh">Orchestrated enterprise</div><div class="od">Agent teams span every function. One orchestrator drives outcomes.</div><div class="ol">Future \u00b7 Goal-driven metamorphic systems</div></div>
+<div class="oc" onclick="go(3)"><div class="on_">01</div><div class="oh">Single task</div><div class="od">One AI takes over one repetitive job. A human still reviews every output and makes the call.</div><div class="ol">Level 0 to 1 · Prompt chaining + Routing</div></div>
+<div class="oc" onclick="go(4)"><div class="on_">02</div><div class="oh">Complex workflow</div><div class="od">One AI manages a multi-step process, reading, reasoning, deciding, and acting.</div><div class="ol">Level 2 · Tool use + Planning + Human in loop</div></div>
+<div class="oc" onclick="go(5)"><div class="on_">03</div><div class="oh">Multi-agent team</div><div class="od">Specialized agents collaborate, passing context to each other automatically.</div><div class="ol">Level 3 · Multi-agent + A2A communication</div></div>
+<div class="oc" onclick="go(6)"><div class="on_">04</div><div class="oh">Orchestrated enterprise</div><div class="od">Agent teams span every function. One orchestrator drives outcomes.</div><div class="ol">Future · Goal-driven metamorphic systems</div></div>
 </div></div>
+<!-- ===== P4 STAGE 1 ===== -->
+<div class="Z P" data-i="3">
+<div class="ki" style="color:var(--blue)">Stage 01</div>
+<div class="st">The single <span style="color:var(--blue)">task</span></div>
+<div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:.3rem"><span class="tg">Prompt chaining</span><span class="tg">Routing</span><span class="tg">Data extraction</span></div>
+<div class="SL">
+<div class="SL-main">
+<div class="SL-title">How it works: one AI, one job, human reviews exceptions</div>
+<div class="SL-svg"><svg viewBox="0 0 520 280">
+<defs><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M2 2L8 5L2 8" fill="none" stroke="#6878A0" stroke-width="1.5"/></marker><marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M2 2L8 5L2 8" fill="none" stroke="rgba(48,208,144,.5)" stroke-width="1.5"/></marker><marker id="aB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M2 2L8 5L2 8" fill="none" stroke="rgba(74,144,217,.5)" stroke-width="1.5"/></marker><marker id="aA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M2 2L8 5L2 8" fill="none" stroke="rgba(232,168,56,.5)" stroke-width="1.5"/></marker></defs>
+<g class="an" data-d="100"><rect x="15" y="70" width="105" height="85" rx="10" fill="rgba(200,200,190,.07)" stroke="rgba(200,200,190,.18)"/><text class="dg-t" x="68" y="100" font-size="12" fill="#B8B8B0">Incoming</text><text class="dg-s" x="68" y="118" font-size="9" fill="#7A7A88">complaints</text><text class="dg-s" x="68" y="134" font-size="9" fill="#7A7A88">23,647 / year</text></g>
+<g class="an" data-d="300"><line x1="120" y1="112" x2="168" y2="112" stroke="#6878A0" stroke-width="1" marker-end="url(#a1)"/></g>
+<g class="an" data-d="450"><rect x="170" y="62" width="150" height="100" rx="12" fill="rgba(144,112,232,.1)" stroke="rgba(144,112,232,.3)" stroke-width="1.5"/><text class="dg-t" x="245" y="96" font-size="13" fill="#C0A8F0">AI classifier</text><text class="dg-s" x="245" y="116" font-size="9" fill="#8878B0">Reads text, assigns category</text><text class="dg-s" x="245" y="130" font-size="9" fill="#8878B0">in seconds</text></g>
+<g class="an" data-d="700"><path d="M320,88 L368,50" stroke="rgba(48,208,144,.45)" fill="none" marker-end="url(#aG)"/></g>
+<g class="an" data-d="800"><path d="M320,112 L368,112" stroke="rgba(74,144,217,.45)" fill="none" marker-end="url(#aB)"/></g>
+<g class="an" data-d="900"><path d="M320,136 L368,174" stroke="rgba(232,168,56,.45)" fill="none" marker-end="url(#aA)"/></g>
+<g class="an" data-d="750"><rect x="370" y="20" width="132" height="52" rx="8" fill="rgba(48,208,144,.08)" stroke="rgba(48,208,144,.25)"/><text class="dg-t" x="436" y="40" font-size="11" fill="#60E8B0">Billing</text><text class="dg-s" x="436" y="56" font-size="8.5" fill="#408870">46% of issues</text></g>
+<g class="an" data-d="850"><rect x="370" y="86" width="132" height="52" rx="8" fill="rgba(74,144,217,.08)" stroke="rgba(74,144,217,.25)"/><text class="dg-t" x="436" y="106" font-size="11" fill="#80B8F0">Service delivery</text><text class="dg-s" x="436" y="122" font-size="8.5" fill="#406890">25% of issues</text></g>
+<g class="an" data-d="950"><rect x="370" y="152" width="132" height="52" rx="8" fill="rgba(232,168,56,.08)" stroke="rgba(232,168,56,.25)"/><text class="dg-t" x="436" y="172" font-size="11" fill="#F0C860">Contract disputes</text><text class="dg-s" x="436" y="188" font-size="8.5" fill="#907840">+ other types</text></g>
+<g class="an" data-d="1100"><line x1="245" y1="162" x2="245" y2="218" stroke="#5A6878" stroke-dasharray="4 3" marker-end="url(#a1)"/></g>
+<g class="an" data-d="1250"><rect x="185" y="220" width="120" height="48" rx="8" fill="rgba(200,200,190,.05)" stroke="rgba(200,200,190,.12)"/><text class="dg-t" x="245" y="238" font-size="10.5" fill="#A0A098">Human reviewer</text><text class="dg-s" x="245" y="254" font-size="8.5" fill="#686878">Checks edge cases only</text></g>
+</svg></div></div>
+<div class="SL-side">
+<div class="tb"><div class="tb-t"><strong>Volume handled</strong> without adding headcount</div></div>
+<div class="tb"><div class="tb-t"><strong>Seconds</strong> per item instead of minutes</div></div>
+<div class="tb"><div class="tb-t">Human reviews <strong>only exceptions</strong></div></div>
+<div class="tb"><div class="tb-t">Applied to complaints, grants, demand signals</div></div>
+</div></div></div>
+<!-- ===== P5 STAGE 2 ===== -->
+<div class="Z P" data-i="4">
+<div class="ki" style="color:var(--pu)">Stage 02</div>
+<div class="st">The complex <span style="color:var(--pu)">workflow</span></div>
+<div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:.3rem"><span class="tg">Tool use</span><span class="tg">Planning</span><span class="tg">Human in the loop</span><span class="tg">Knowledge retrieval</span></div>
+<div class="SL">
+<div class="SL-main">
+<div class="SL-title">How it works: one AI, multiple steps, judgment calls</div>
+<div class="SL-svg"><svg viewBox="0 0 520 280">
+<g class="an" data-d="100"><rect x="15" y="60" width="100" height="78" rx="10" fill="rgba(144,112,232,.08)" stroke="rgba(144,112,232,.25)"/><text class="dg-t" x="65" y="90" font-size="11" fill="#C0A8F0">Perceive</text><text class="dg-s" x="65" y="108" font-size="8.5" fill="#8878B0">OCR, APIs, parsing</text></g>
+<g class="an" data-d="250"><line x1="115" y1="99" x2="150" y2="99" stroke="rgba(144,112,232,.35)" marker-end="url(#a1)"/></g>
+<g class="an" data-d="380"><rect x="152" y="60" width="118" height="78" rx="10" fill="rgba(144,112,232,.08)" stroke="rgba(144,112,232,.25)"/><text class="dg-t" x="211" y="87" font-size="11" fill="#C0A8F0">Plan + Reason</text><text class="dg-s" x="211" y="103" font-size="8.5" fill="#8878B0">Context engineering</text><text class="dg-s" x="211" y="117" font-size="8.5" fill="#8878B0">selects focused data</text></g>
+<g class="an" data-d="530"><line x1="270" y1="99" x2="308" y2="99" stroke="rgba(144,112,232,.35)" marker-end="url(#a1)"/></g>
+<g class="an" data-d="660"><rect x="310" y="60" width="118" height="78" rx="10" fill="rgba(144,112,232,.08)" stroke="rgba(144,112,232,.25)"/><text class="dg-t" x="369" y="90" font-size="11" fill="#C0A8F0">Decide + Act</text><text class="dg-s" x="369" y="108" font-size="8.5" fill="#8878B0">Approve or escalate</text></g>
+<g class="an" data-d="810"><path d="M369,138 L369,182" stroke="rgba(48,208,144,.35)" fill="none" marker-end="url(#aG)"/></g>
+<g class="an" data-d="940"><rect x="310" y="184" width="118" height="62" rx="10" fill="rgba(48,208,144,.07)" stroke="rgba(48,208,144,.2)"/><text class="dg-t" x="369" y="208" font-size="11" fill="#60E8B0">Execute + Learn</text><text class="dg-s" x="369" y="226" font-size="8.5" fill="#408870">Post to system, improve</text></g>
+<g class="an" data-d="700"><line x1="310" y1="124" x2="213" y2="184" stroke="#5A6878" stroke-dasharray="4 3" marker-end="url(#a1)"/><text class="dg-l" x="252" y="160">escalate</text></g>
+<g class="an" data-d="800"><rect x="152" y="186" width="110" height="56" rx="8" fill="rgba(232,168,56,.05)" stroke="rgba(232,168,56,.18)"/><text class="dg-t" x="207" y="208" font-size="10.5" fill="#E0B050">Human</text><text class="dg-s" x="207" y="224" font-size="8.5" fill="#907840">Exceptions only</text></g>
+</svg></div></div>
+<div class="SL-side">
+<div class="tb"><div class="tb-t">AI <strong>reads, reasons, decides, acts</strong> across the full chain</div></div>
+<div class="tb"><div class="tb-t"><strong>Context engineering</strong> curates focused data at every step</div></div>
+<div class="tb"><div class="tb-t">Humans see <strong>only unresolved exceptions</strong></div></div>
+<div class="tb"><div class="tb-t">Applied in invoicing, compliance, onboarding</div></div>
+</div></div></div>
+<!-- ===== P6 STAGE 3 ===== -->
+<div class="Z P" data-i="5">
+<div class="ki" style="color:var(--co)">Stage 03</div>
+<div class="st">The multi-agent <span style="color:var(--co)">team</span></div>
+<div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:.3rem"><span class="tg">Multi-agent collaboration</span><span class="tg">Inter-agent communication</span><span class="tg">Memory</span></div>
+<div class="SL">
+<div class="SL-main">
+<div class="SL-title">How it works: specialized agents sharing context in real time</div>
+<div class="SL-svg"><svg viewBox="0 0 520 240">
+<g class="an" data-d="100"><rect x="15" y="83" width="100" height="64" rx="10" fill="rgba(224,96,80,.07)" stroke="rgba(224,96,80,.22)"/><text class="dg-t" x="65" y="107" font-size="11" fill="#F08878">Data layer</text><text class="dg-s" x="65" y="124" font-size="8" fill="#906858">Single source of truth</text></g>
+<g class="an" data-d="280"><path d="M115,98 L172,49" stroke="rgba(74,144,217,.35)" fill="none" marker-end="url(#aB)"/></g>
+<g class="an" data-d="350"><path d="M115,115 L172,115" stroke="rgba(144,112,232,.35)" fill="none" marker-end="url(#a1)"/></g>
+<g class="an" data-d="420"><path d="M115,132 L172,181" stroke="rgba(48,208,144,.35)" fill="none" marker-end="url(#aG)"/></g>
+<g class="an" data-d="320"><rect x="172" y="18" width="138" height="62" rx="10" fill="rgba(74,144,217,.08)" stroke="rgba(74,144,217,.25)"/><text class="dg-t" x="241" y="36" font-size="10.5" fill="#80B8F0">A1 Demand</text><text class="dg-s" x="241" y="52" font-size="8" fill="#507898">POS + weather + events</text><text class="dg-s" x="241" y="65" font-size="7.5" fill="#4A90D9">Output: volume forecast</text></g>
+<g class="an" data-d="500"><rect x="172" y="84" width="138" height="62" rx="10" fill="rgba(144,112,232,.08)" stroke="rgba(144,112,232,.25)"/><text class="dg-t" x="241" y="102" font-size="10.5" fill="#C0A8F0">A2 Supply</text><text class="dg-s" x="241" y="118" font-size="8" fill="#8070A0">Forecast + inventory</text><text class="dg-s" x="241" y="131" font-size="7.5" fill="#9070E8">Output: purchase orders</text></g>
+<g class="an" data-d="680"><rect x="172" y="150" width="138" height="62" rx="10" fill="rgba(48,208,144,.08)" stroke="rgba(48,208,144,.25)"/><text class="dg-t" x="241" y="168" font-size="10.5" fill="#60E8B0">A3 Staffing</text><text class="dg-s" x="241" y="184" font-size="8" fill="#408870">Forecast + labour rules</text><text class="dg-s" x="241" y="197" font-size="7.5" fill="#30D090">Output: shift schedule</text></g>
+<g class="an" data-d="600"><line x1="241" y1="80" x2="241" y2="84" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 2"/><line x1="241" y1="146" x2="241" y2="150" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 2"/></g>
+<g class="an" data-d="850"><path d="M310,49 L372,98" stroke="rgba(74,144,217,.25)" fill="none" marker-end="url(#aB)"/><text class="dg-l" x="345" y="62">forecast</text></g>
+<g class="an" data-d="900"><path d="M310,115 L372,115" stroke="rgba(144,112,232,.25)" fill="none" marker-end="url(#a1)"/><text class="dg-l" x="342" y="107">orders</text></g>
+<g class="an" data-d="950"><path d="M310,181 L372,132" stroke="rgba(48,208,144,.25)" fill="none" marker-end="url(#aG)"/><text class="dg-l" x="345" y="170">schedule</text></g>
+<g class="an" data-d="1050"><rect x="372" y="83" width="132" height="64" rx="10" fill="rgba(232,168,56,.06)" stroke="rgba(232,168,56,.2)"/><text class="dg-t" x="438" y="107" font-size="11" fill="#F0C860">Manager</text><text class="dg-s" x="438" y="122" font-size="8.5" fill="#907840">Coordinated plan</text><text class="dg-s" x="438" y="135" font-size="8.5" fill="#907840">Approve or adjust</text></g>
+</svg></div></div>
+<div class="SL-side">
+<div class="tb"><div class="tb-t">Agents <strong>share context</strong> and coordinate automatically</div></div>
+<div class="tb"><div class="tb-t">Demand forecast <strong>drives supply and staffing</strong></div></div>
+<div class="tb"><div class="tb-t">No human needed to <strong>connect the dots</strong></div></div>
+<div class="tb"><div class="tb-t">Applied in operations, crisis response, logistics</div></div>
+</div></div></div>
+<!-- ===== P7 STAGE 4 ===== -->
+<div class="Z P" data-i="6">
+<div class="ki" style="color:var(--gn)">Stage 04</div>
+<div class="st">Orchestrated <span style="color:var(--gn)">enterprise</span></div>
+<div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:.3rem"><span class="tg">Goal setting</span><span class="tg">Resource optimization</span><span class="tg">Guardrails</span><span class="tg">Evaluation</span></div>
+<div class="SL">
+<div class="SL-main">
+<div class="SL-title">How it works: agent teams across every function, one brain at the top</div>
+<div class="SL-svg"><svg viewBox="0 0 540 320">
+<g class="an" data-d="100"><rect x="165" y="8" width="210" height="52" rx="12" fill="rgba(48,208,144,.06)" stroke="rgba(48,208,144,.3)" stroke-width="1.5"/><text class="dg-t" x="270" y="26" font-size="12" fill="#60E8B0">Enterprise Orchestrator</text><text class="dg-s" x="270" y="44" font-size="8" fill="#408870">Goal setting · conflict resolution · evaluation</text></g>
+<g class="an" data-d="200"><rect x="55" y="70" width="430" height="18" rx="4" fill="rgba(224,96,80,.04)" stroke="rgba(224,96,80,.12)"/><text class="dg-s" x="270" y="80" font-size="6.5" fill="#A06050">GUARDRAILS · SAFETY · COMPLIANCE BOUNDARY</text></g>
+<g class="an" data-d="300"><path d="M195,60 L85,100" stroke="rgba(224,96,80,.3)" fill="none" marker-end="url(#a1)"/><path d="M235,60 L205,100" stroke="rgba(144,112,232,.3)" fill="none" marker-end="url(#a1)"/><path d="M305,60 L335,100" stroke="rgba(232,168,56,.3)" fill="none" marker-end="url(#a1)"/><path d="M345,60 L455,100" stroke="rgba(74,144,217,.3)" fill="none" marker-end="url(#a1)"/></g>
+<g class="an" data-d="400"><rect x="20" y="100" width="130" height="95" rx="8" fill="rgba(224,96,80,.05)" stroke="rgba(224,96,80,.15)"/><text class="dg-t" x="85" y="118" font-size="10" fill="#F08878">Procurement</text><text class="dg-s" x="85" y="134" font-size="7.5" fill="#906858">Sourcing agent</text><text class="dg-s" x="85" y="146" font-size="7.5" fill="#906858">Pricing agent</text><text class="dg-s" x="85" y="158" font-size="7.5" fill="#906858">Vendor risk agent</text><text class="dg-s" x="85" y="170" font-size="7.5" fill="#906858">Contract agent</text></g>
+<g class="an" data-d="550"><rect x="158" y="100" width="100" height="95" rx="8" fill="rgba(144,112,232,.05)" stroke="rgba(144,112,232,.15)"/><text class="dg-t" x="208" y="118" font-size="10" fill="#C0A8F0">Engineering</text><text class="dg-s" x="208" y="134" font-size="7.5" fill="#8070A0">Simulation agent</text><text class="dg-s" x="208" y="146" font-size="7.5" fill="#8070A0">Design agent</text><text class="dg-s" x="208" y="158" font-size="7.5" fill="#8070A0">Testing agent</text><text class="dg-s" x="208" y="170" font-size="7.5" fill="#8070A0">Integration agent</text></g>
+<g class="an" data-d="700"><rect x="266" y="100" width="114" height="95" rx="8" fill="rgba(232,168,56,.05)" stroke="rgba(232,168,56,.15)"/><text class="dg-t" x="323" y="118" font-size="10" fill="#F0C860">Compliance</text><text class="dg-s" x="323" y="134" font-size="7.5" fill="#907840">Regulatory agent</text><text class="dg-s" x="323" y="146" font-size="7.5" fill="#907840">Security agent</text><text class="dg-s" x="323" y="158" font-size="7.5" fill="#907840">Audit trail agent</text><text class="dg-s" x="323" y="170" font-size="7.5" fill="#907840">Export control agent</text></g>
+<g class="an" data-d="850"><rect x="388" y="100" width="130" height="95" rx="8" fill="rgba(74,144,217,.05)" stroke="rgba(74,144,217,.15)"/><text class="dg-t" x="453" y="118" font-size="10" fill="#80B8F0">Program mgmt</text><text class="dg-s" x="453" y="134" font-size="7.5" fill="#507898">Milestone agent</text><text class="dg-s" x="453" y="146" font-size="7.5" fill="#507898">Budget agent</text><text class="dg-s" x="453" y="158" font-size="7.5" fill="#507898">Risk agent</text><text class="dg-s" x="453" y="170" font-size="7.5" fill="#507898">Reporting agent</text></g>
+<g class="an" data-d="900"><line x1="150" y1="148" x2="158" y2="148" stroke="rgba(255,255,255,.06)" stroke-dasharray="2 2"/><line x1="258" y1="148" x2="266" y2="148" stroke="rgba(255,255,255,.06)" stroke-dasharray="2 2"/><line x1="380" y1="148" x2="388" y2="148" stroke="rgba(255,255,255,.06)" stroke-dasharray="2 2"/></g>
+<g class="an" data-d="1000"><path d="M85,195 L230,240" stroke="rgba(180,170,150,.12)" fill="none"/><path d="M208,195 L248,240" stroke="rgba(180,170,150,.12)" fill="none"/><path d="M323,195 L290,240" stroke="rgba(180,170,150,.12)" fill="none"/><path d="M453,195 L310,240" stroke="rgba(180,170,150,.12)" fill="none"/></g>
+<g class="an" data-d="1150"><rect x="195" y="230" width="150" height="65" rx="10" fill="rgba(232,168,56,.05)" stroke="rgba(232,168,56,.2)" stroke-width="1.2"/><text class="dg-t" x="270" y="252" font-size="12" fill="#F0C860">CEO Dashboard</text><text class="dg-s" x="270" y="268" font-size="8" fill="#907840">Live status · risk alerts</text><text class="dg-s" x="270" y="280" font-size="8" fill="#907840">Cross-functional decision queue</text></g>
+</svg></div></div>
+<div class="SL-side">
+<div class="tb"><div class="tb-t"><strong>16+ agents</strong> across four functions, one orchestrator</div></div>
+<div class="tb"><div class="tb-t">Spec change cascades <strong>automatically</strong> through procurement, compliance, timeline</div></div>
+<div class="tb"><div class="tb-t">Guardrails enforce <strong>safety and compliance</strong> boundaries</div></div>
+<div class="tb"><div class="tb-t">System <strong>reshapes its own workforce</strong> per goal</div></div>
+<div class="tb"><div class="tb-t">CEO sees <strong>live decisions</strong>, not stale reports</div></div>
+</div></div></div>
+<!-- ===== P8 KNOWLEDGE GRAPH ===== -->
+<div class="Z P" data-i="7">
+<div class="ki" style="color:var(--blue)">The foundation</div>
+<div class="st">The organizational <span style="color:var(--blue)">knowledge graph</span></div>
+<div class="sd">The connective tissue that makes orchestration possible. Agents, systems, data, and decisions linked in a single traversable network.</div>
+<div class="SL">
+<div class="SL-main">
+<div class="SL-title">Every agent, every system, every relationship mapped</div>
+<div class="SL-svg"><svg viewBox="0 0 580 320">
+<defs><radialGradient id="kgG"><stop offset="0%" stop-color="#4A90D9"/><stop offset="100%" stop-color="transparent"/></radialGradient><marker id="kA" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M1 1L5 3L1 5" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="1"/></marker></defs>
+<ellipse class="an" data-d="0" cx="290" cy="160" rx="260" ry="150" fill="url(#kgG)" opacity=".03"/>
+<g class="an" data-d="800"><path d="M85,230 C120,260 180,260 218,230" stroke="rgba(224,96,80,.15)" stroke-width="1" fill="none"/><text class="dg-l" x="150" y="258">PO → contract</text></g>
+<g class="an" data-d="820"><path d="M260,215 C300,240 360,245 405,225" stroke="rgba(232,168,56,.12)" stroke-width="1" fill="none" stroke-dasharray="3 2"/><text class="dg-l" x="330" y="242">terms → controls</text></g>
+<g class="an" data-d="840"><path d="M490,195 C460,155 400,135 350,148" stroke="rgba(74,144,217,.12)" stroke-width="1" fill="none" stroke-dasharray="3 2"/><text class="dg-l" x="430" y="148">milestones → specs</text></g>
+<g class="an" data-d="860"><path d="M95,195 C130,150 200,130 240,122" stroke="rgba(48,208,144,.12)" stroke-width="1" fill="none" stroke-dasharray="3 2"/></g>
+<g class="an" data-d="880"><path d="M405,210 C350,250 200,260 95,238" stroke="rgba(255,255,255,.06)" stroke-width="1" fill="none" stroke-dasharray="3 2"/><text class="dg-l" x="250" y="264">audit → vendor records</text></g>
+<g class="an" data-d="500"><path d="M75,80 L78,192" stroke="rgba(224,96,80,.3)" stroke-width="1.3" fill="none" marker-end="url(#kA)"/></g>
+<g class="an" data-d="510"><path d="M110,80 L215,192" stroke="rgba(224,96,80,.18)" stroke-width="1" fill="none" marker-end="url(#kA)"/></g>
+<g class="an" data-d="520"><path d="M230,80 L320,140" stroke="rgba(144,112,232,.3)" stroke-width="1.3" fill="none" marker-end="url(#kA)"/></g>
+<g class="an" data-d="530"><path d="M260,80 L480,182" stroke="rgba(144,112,232,.15)" stroke-width="1" fill="none" marker-end="url(#kA)"/></g>
+<g class="an" data-d="540"><path d="M380,80 L420,192" stroke="rgba(232,168,56,.3)" stroke-width="1.3" fill="none" marker-end="url(#kA)"/></g>
+<g class="an" data-d="550"><path d="M355,80 L240,192" stroke="rgba(232,168,56,.15)" stroke-width="1" fill="none" marker-end="url(#kA)"/></g>
+<g class="an" data-d="560"><path d="M510,80 L495,182" stroke="rgba(74,144,217,.3)" stroke-width="1.3" fill="none" marker-end="url(#kA)"/></g>
+<g class="an" data-d="570"><path d="M490,80 L260,112" stroke="rgba(74,144,217,.15)" stroke-width="1" fill="none" marker-end="url(#kA)"/></g>
+<g class="an" data-d="580"><path d="M500,80 L345,140" stroke="rgba(74,144,217,.1)" stroke-width="1" fill="none" stroke-dasharray="3 2"/></g>
+<g class="an" data-d="590"><path d="M360,80 L90,192" stroke="rgba(232,168,56,.1)" stroke-width="1" fill="none" stroke-dasharray="3 2"/></g>
+<g class="an" data-d="595"><path d="M215,80 L85,192" stroke="rgba(144,112,232,.08)" stroke-width="1" fill="none" stroke-dasharray="3 2"/></g>
+<g class="an" data-d="450"><path d="M128,55 L158,55" stroke="rgba(255,255,255,.1)" stroke-width="1" stroke-dasharray="2 2"/><path d="M288,55 L318,55" stroke="rgba(255,255,255,.1)" stroke-width="1" stroke-dasharray="2 2"/><path d="M428,55 L460,55" stroke="rgba(255,255,255,.1)" stroke-width="1" stroke-dasharray="2 2"/></g>
+<g class="an" data-d="100"><rect x="28" y="30" width="100" height="50" rx="10" fill="rgba(224,96,80,.12)" stroke="rgba(224,96,80,.35)" stroke-width="1.5"/><text class="dg-t" x="78" y="50" font-size="10.5" fill="#F09080">Procurement</text><text class="dg-s" x="78" y="65" font-size="7" fill="#906858">Sourcing · Pricing · Risk</text></g>
+<g class="an" data-d="200"><rect x="158" y="30" width="100" height="50" rx="10" fill="rgba(144,112,232,.12)" stroke="rgba(144,112,232,.35)" stroke-width="1.5"/><text class="dg-t" x="208" y="50" font-size="10.5" fill="#C0A8F0">Engineering</text><text class="dg-s" x="208" y="65" font-size="7" fill="#8070A0">Design · Test · Integrate</text></g>
+<g class="an" data-d="300"><rect x="318" y="30" width="100" height="50" rx="10" fill="rgba(232,168,56,.12)" stroke="rgba(232,168,56,.35)" stroke-width="1.5"/><text class="dg-t" x="368" y="50" font-size="10.5" fill="#F0C860">Compliance</text><text class="dg-s" x="368" y="65" font-size="7" fill="#907840">Regulatory · Audit</text></g>
+<g class="an" data-d="400"><rect x="460" y="30" width="100" height="50" rx="10" fill="rgba(74,144,217,.12)" stroke="rgba(74,144,217,.35)" stroke-width="1.5"/><text class="dg-t" x="510" y="50" font-size="10.5" fill="#80B8F0">Program mgmt</text><text class="dg-s" x="510" y="65" font-size="7" fill="#507898">Budget · Risk · Timeline</text></g>
+<g class="an" data-d="700"><rect x="175" y="100" width="180" height="30" rx="6" fill="rgba(48,208,144,.04)" stroke="rgba(48,208,144,.18)" stroke-dasharray="4 2"/><text class="dg-t" x="265" y="112" font-size="8.5" fill="#50C890">KNOWLEDGE GRAPH LAYER</text><text class="dg-s" x="265" y="124" font-size="6.5" fill="#408870">Relationships · Context · Memory</text></g>
+<g class="an" data-d="600"><rect x="35" y="195" width="90" height="46" rx="8" fill="rgba(224,96,80,.07)" stroke="rgba(224,96,80,.18)"/><text class="dg-t" x="80" y="213" font-size="9.5" fill="#D08070">SAP / ERP</text><text class="dg-s" x="80" y="228" font-size="6.5" fill="#906858">Vendors · POs · Invoices</text></g>
+<g class="an" data-d="630"><rect x="175" y="195" width="90" height="46" rx="8" fill="rgba(200,160,100,.07)" stroke="rgba(200,160,100,.18)"/><text class="dg-t" x="220" y="213" font-size="9.5" fill="#D0A868">DocuSign</text><text class="dg-s" x="220" y="228" font-size="6.5" fill="#907840">Contracts · NDAs</text></g>
+<g class="an" data-d="660"><rect x="285" y="145" width="90" height="40" rx="8" fill="rgba(144,112,232,.07)" stroke="rgba(144,112,232,.18)"/><text class="dg-t" x="330" y="161" font-size="9.5" fill="#B098E0">CAD / PLM</text><text class="dg-s" x="330" y="175" font-size="6.5" fill="#8070A0">Specs · BOMs · Drawings</text></g>
+<g class="an" data-d="690"><rect x="375" y="200" width="90" height="46" rx="8" fill="rgba(232,168,56,.07)" stroke="rgba(232,168,56,.18)"/><text class="dg-t" x="420" y="218" font-size="9.5" fill="#E0B850">GRC</text><text class="dg-s" x="420" y="233" font-size="6.5" fill="#907840">Regulations · Controls</text></g>
+<g class="an" data-d="720"><rect x="455" y="185" width="90" height="40" rx="8" fill="rgba(74,144,217,.07)" stroke="rgba(74,144,217,.18)"/><text class="dg-t" x="500" y="201" font-size="9.5" fill="#80B0E0">Jira / PM</text><text class="dg-s" x="500" y="215" font-size="6.5" fill="#507898">Tasks · Timelines</text></g>
+<g class="an" data-d="750"><rect x="215" y="105" width="50" height="28" rx="6" fill="rgba(48,208,144,.06)" stroke="rgba(48,208,144,.15)"/><text class="dg-t" x="240" y="122" font-size="8" fill="#60C898">BI</text></g>
+<g class="an" data-d="900"><circle cx="140" cy="160" r="12" fill="rgba(224,96,80,.05)" stroke="rgba(224,96,80,.12)"/><text class="dg-s" x="140" y="162" font-size="5.5" fill="#A07060">Invoice</text></g>
+<g class="an" data-d="910"><circle cx="155" cy="260" r="12" fill="rgba(200,160,100,.05)" stroke="rgba(200,160,100,.12)"/><text class="dg-s" x="155" y="262" font-size="5.5" fill="#907840">NDA</text></g>
+<g class="an" data-d="920"><circle cx="310" cy="260" r="12" fill="rgba(232,168,56,.05)" stroke="rgba(232,168,56,.12)"/><text class="dg-s" x="310" y="262" font-size="5.5" fill="#907840">Audit</text></g>
+<g class="an" data-d="930"><circle cx="450" cy="260" r="12" fill="rgba(74,144,217,.05)" stroke="rgba(74,144,217,.12)"/><text class="dg-s" x="450" y="262" font-size="5.5" fill="#507898">Sprint</text></g>
+<g class="an" data-d="940"><circle cx="540" cy="145" r="12" fill="rgba(74,144,217,.05)" stroke="rgba(74,144,217,.12)"/><text class="dg-s" x="540" y="147" font-size="5.5" fill="#507898">Report</text></g>
+<g class="an" data-d="950"><circle cx="30" cy="150" r="12" fill="rgba(224,96,80,.05)" stroke="rgba(224,96,80,.12)"/><text class="dg-s" x="30" y="152" font-size="5.5" fill="#906858">Vendor</text></g>
+<g class="an" data-d="960"><circle cx="400" cy="150" r="12" fill="rgba(144,112,232,.05)" stroke="rgba(144,112,232,.12)"/><text class="dg-s" x="400" y="152" font-size="5.5" fill="#8070A0">BOM</text></g>
+<g class="an" data-d="970"><circle cx="265" cy="280" r="12" fill="rgba(48,208,144,.05)" stroke="rgba(48,208,144,.12)"/><text class="dg-s" x="265" y="282" font-size="5.5" fill="#408870">KPI</text></g>
+<g class="an" data-d="1000"><line x1="140" y1="172" x2="95" y2="195" stroke="rgba(224,96,80,.08)"/><line x1="30" y1="162" x2="55" y2="195" stroke="rgba(224,96,80,.08)"/><line x1="155" y1="248" x2="200" y2="241" stroke="rgba(200,160,100,.08)"/><line x1="310" y1="248" x2="400" y2="246" stroke="rgba(232,168,56,.08)"/><line x1="450" y1="248" x2="490" y2="225" stroke="rgba(74,144,217,.08)"/><line x1="540" y1="157" x2="520" y2="185" stroke="rgba(74,144,217,.08)"/><line x1="400" y1="162" x2="355" y2="145" stroke="rgba(144,112,232,.08)"/><line x1="265" y1="268" x2="250" y2="131" stroke="rgba(48,208,144,.06)"/></g>
+<g class="an" data-d="1100"><rect x="35" y="280" width="280" height="26" rx="5" fill="rgba(48,208,144,.05)" stroke="rgba(48,208,144,.12)"/><text class="dg-s" x="175" y="296" font-size="7.5" fill="#50C890">"Which contracts are exposed if this spec changes?"</text></g>
+</svg></div></div>
+<div class="SL-side">
+<div class="tb"><div class="tb-t">Every agent connects to <strong>multiple systems</strong>, not just one</div></div>
+<div class="tb"><div class="tb-t">Systems connect <strong>laterally</strong>: a PO in SAP links to a contract in DocuSign links to a control in GRC</div></div>
+<div class="tb"><div class="tb-t">A spec change in CAD triggers <strong>procurement repricing, compliance review, and timeline update</strong> simultaneously</div></div>
+<div class="tb"><div class="tb-t">Data objects (invoices, BOMs, audits) are <strong>first-class nodes</strong> that agents can discover and reason over</div></div>
+</div></div></div>
+<!-- ===== P9 BENEFITS ===== -->
+<div class="Z P" data-i="8">
+<div class="ki" style="color:var(--blue)">Value comparison</div>
+<div class="st">Where the real <span style="color:var(--blue)">value</span> lives</div>
+<div class="sd">Click a category to expand or collapse.</div>
+<div class="TW"><table class="TB"><thead><tr><th>Benefit</th><th>Stage 1</th><th>Stage 2</th><th>Stage 3</th><th>Stage 4</th></tr></thead><tbody>
+<tr class="CR" data-cat="cost" onclick="toggleCat('cost')"><td style="border-left-color:var(--gn);color:var(--gn)"><span class="arr">&#9660;</span>Cost</td><td></td><td></td><td></td><td></td></tr>
+<tr data-g="cost"><td>Reduces manual effort and headcount pressure</td><td><span class="dt y"></span></td><td><span class="dt y"></span></td><td><span class="dt y"></span></td><td><span class="dt g"></span></td></tr>
+<tr data-g="cost"><td>Eliminates process waste and rework</td><td><span class="dt n"></span></td><td><span class="dt y"></span></td><td><span class="dt y"></span></td><td><span class="dt g"></span></td></tr>
+<tr data-g="cost"><td>Enterprise wide resource optimization</td><td><span class="dt n"></span></td><td><span class="dt n"></span></td><td><span class="dt n"></span></td><td><span class="dt g"></span></td></tr>
+<tr class="CR" data-cat="rev" onclick="toggleCat('rev')"><td style="border-left-color:var(--blue);color:var(--blue)"><span class="arr">&#9660;</span>Revenue</td><td></td><td></td><td></td><td></td></tr>
+<tr data-g="rev"><td>Faster time to decision</td><td><span class="dt y"></span></td><td><span class="dt y"></span></td><td><span class="dt y"></span></td><td><span class="dt g"></span></td></tr>
+<tr data-g="rev"><td>New service and product opportunities</td><td><span class="dt n"></span></td><td><span class="dt n"></span></td><td><span class="dt y"></span></td><td><span class="dt g"></span></td></tr>
+<tr data-g="rev"><td>CEO level decision intelligence</td><td><span class="dt n"></span></td><td><span class="dt n"></span></td><td><span class="dt n"></span></td><td><span class="dt g"></span></td></tr>
+<tr class="CR" data-cat="qual" onclick="toggleCat('qual')"><td style="border-left-color:var(--pu);color:var(--pu)"><span class="arr">&#9660;</span>Quality</td><td></td><td></td><td></td><td></td></tr>
+<tr data-g="qual"><td>Consistent handling of unstructured data</td><td><span class="dt y"></span></td><td><span class="dt y"></span></td><td><span class="dt y"></span></td><td><span class="dt g"></span></td></tr>
+<tr data-g="qual"><td>Multi-step reasoning and judgment</td><td><span class="dt n"></span></td><td><span class="dt y"></span></td><td><span class="dt y"></span></td><td><span class="dt g"></span></td></tr>
+<tr data-g="qual"><td>Continuous self improvement</td><td><span class="dt n"></span></td><td><span class="dt n"></span></td><td><span class="dt n"></span></td><td><span class="dt g"></span></td></tr>
+<tr class="CR" data-cat="flex" onclick="toggleCat('flex')"><td style="border-left-color:var(--am);color:var(--am)"><span class="arr">&#9660;</span>Flexibility</td><td></td><td></td><td></td><td></td></tr>
+<tr data-g="flex"><td>Cross domain coordination</td><td><span class="dt n"></span></td><td><span class="dt n"></span></td><td><span class="dt y"></span></td><td><span class="dt g"></span></td></tr>
+<tr data-g="flex"><td>Cross functional conflict resolution</td><td><span class="dt n"></span></td><td><span class="dt n"></span></td><td><span class="dt n"></span></td><td><span class="dt g"></span></td></tr>
+<tr data-g="flex"><td>Dynamic agent topology</td><td><span class="dt n"></span></td><td><span class="dt n"></span></td><td><span class="dt n"></span></td><td><span class="dt g"></span></td></tr>
+</tbody></table></div></div>
+<!-- ===== P10 ABOUT ===== -->
+<div class="Z P" data-i="9">
+<div class="ki" style="color:var(--blue)">What we do</div>
+<div class="st" style="font-size:clamp(32px,5vw,50px)">INSCEND <span style="color:var(--blue)">AI</span></div>
+<div style="font-size:18px;color:rgba(255,255,255,.6);margin-bottom:1.25rem;font-weight:300;max-width:550px;line-height:1.5">From strategy to deployment, we turn automation into competitive advantage.</div>
+<div class="ab-grid">
+<div class="ab-c"><h4>AI Strategy and Road Mapping</h4><p>Identify high-impact opportunities and build a quantified plan. Grounded in business value, data readiness, and measurable outcomes.</p><div class="ab-tags"><span class="ab-tag">ROI modeling</span><span class="ab-tag">Opportunity scoring</span><span class="ab-tag">Implementation roadmap</span><span class="ab-tag">Board-ready deliverables</span></div></div>
+<div class="ab-c"><h4>Automation and Workflows</h4><p>Design and deploy AI powered workflows that remove manual work, reduce errors, and speed up operations end to end.</p><div class="ab-tags"><span class="ab-tag">Process redesign</span><span class="ab-tag">System integration</span><span class="ab-tag">Measurable cost reduction</span></div></div>
+<div class="ab-c"><h4>Training and Enablement</h4><p>Applied AI skills for teams, function specific upskilling, and custom learning assets that drive confident adoption at scale.</p><div class="ab-tags"><span class="ab-tag">Executive workshops</span><span class="ab-tag">Team upskilling</span><span class="ab-tag">Adoption playbooks</span></div></div>
+</div></div>
+<!-- ===== P11 CONTACT ===== -->
+<div class="Z contact P" data-i="10">
+<div class="wave-art" style="opacity:1"><svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+<path d="M-100 80 C100 50 350 140 580 100 S850 20 1080 80 S1350 150 1550 100" fill="none" stroke="rgba(255,255,255,.03)" stroke-width="1.8"/>
+<path d="M-100 130 C120 100 370 190 600 150 S880 60 1100 130 S1380 200 1550 150" fill="none" stroke="rgba(255,255,255,.025)" stroke-width="1.5"/>
+<path d="M-100 180 C140 150 380 240 620 200 S900 100 1120 180 S1400 250 1550 200" fill="none" stroke="rgba(255,255,255,.02)" stroke-width="2"/>
+<path d="M-100 280 C150 240 400 340 620 290 S880 190 1100 270 S1380 340 1550 290" fill="none" stroke="rgba(255,255,255,.04)" stroke-width="2.5"/>
+<path d="M-100 320 C170 280 420 380 650 330 S900 230 1120 310 S1400 380 1550 330" fill="none" stroke="rgba(255,255,255,.035)" stroke-width="2"/>
+<path d="M-100 360 C190 320 440 420 660 370 S920 270 1140 350 S1420 420 1550 370" fill="none" stroke="rgba(255,255,255,.03)" stroke-width="3"/>
+<path d="M-100 400 C210 360 460 460 680 410 S940 310 1160 390 S1440 460 1550 410" fill="none" stroke="rgba(255,255,255,.025)" stroke-width="2.2"/>
+<path d="M-100 440 C230 400 480 500 700 450 S960 350 1180 430 S1460 500 1550 450" fill="none" stroke="rgba(255,255,255,.035)" stroke-width="1.5"/>
+<path d="M-100 520 C180 480 430 570 660 520 S920 420 1140 500 S1400 570 1550 520" fill="none" stroke="rgba(255,255,255,.03)" stroke-width="3.5"/>
+<path d="M-100 560 C200 520 450 610 680 560 S940 460 1160 540 S1420 610 1550 560" fill="none" stroke="rgba(255,255,255,.02)" stroke-width="2.8"/>
+<path d="M-100 600 C220 560 470 650 700 600 S960 500 1180 580 S1440 650 1550 600" fill="none" stroke="rgba(255,255,255,.025)" stroke-width="1.8"/>
+<path d="M-100 650 C160 620 400 700 640 650 S900 560 1120 640 S1380 700 1550 660" fill="none" stroke="rgba(255,255,255,.02)" stroke-width="4"/>
+<path d="M-100 700 C200 670 440 750 680 700 S940 610 1160 690 S1420 750 1550 710" fill="none" stroke="rgba(255,255,255,.015)" stroke-width="3.2"/>
+<ellipse cx="400" cy="350" rx="300" ry="200" fill="url(#wgF1)" opacity=".04"/>
+<ellipse cx="1050" cy="450" rx="350" ry="250" fill="url(#wgF2)" opacity=".05"/>
+<ellipse cx="720" cy="250" rx="200" ry="150" fill="url(#wgF3)" opacity=".03"/>
+<defs><radialGradient id="wgF1"><stop offset="0%" stop-color="#9070E8"/><stop offset="100%" stop-color="transparent"/></radialGradient><radialGradient id="wgF2"><stop offset="0%" stop-color="#4A90D9"/><stop offset="100%" stop-color="transparent"/></radialGradient><radialGradient id="wgF3"><stop offset="0%" stop-color="#4A90D9"/><stop offset="100%" stop-color="transparent"/></radialGradient></defs>
+</svg></div>
+<div class="ct-logo-wrap"><div class="ct-logo-big" id="ctLogoBig">INSCEND <em>AI</em></div></div>
+<div class="ct-c">
+<div class="ct-lg">INSCEND <em>AI</em></div>
+<div class="ct-tg">Automate. Integrate. Grow.</div>
+<div class="ct-row"><div class="ct-i">info&#64;inscendai.com</div><div class="ct-i">(437) 778 4955</div><div class="ct-i">inscendai.com</div></div>
+<div class="ct-loc">Toronto, Canada &middot; Dubai, UAE</div>
+</div></div>
+</div>
+<div class="nv"><button class="btn" id="pb" onclick="pv()" disabled>&#8592; Back</button><div class="dots" id="ds"></div><button class="btn" id="xb" onclick="nx()">Next &#8594;</button></div>
+<script>
+const SL=document.querySelectorAll('.Z'),N=SL.length;let c=0;const D=document.getElementById('ds');
+for(let i=0;i<N;i++){const b=document.createElement('button');b.className='dp'+(i===0?' a':'');b.onclick=()=>go(i);D.appendChild(b)}
+function go(i){if(i<0||i>=N||i===c)return;SL[c].classList.remove('on');SL[c].classList.add('ex');const p=c;c=i;SL[c].classList.add('on');setTimeout(()=>SL[p].classList.remove('ex'),400);uN();an(c);if(i===N-1)animLogo()}
+function nx(){go(c+1)}function pv(){go(c-1)}
+function uN(){document.getElementById('pb').disabled=c===0;document.getElementById('xb').disabled=c===N-1;document.querySelectorAll('.dp').forEach((d,i)=>d.classList.toggle('a',i===c))}
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();nx()}if(e.key==='ArrowLeft'){e.preventDefault();pv()}});
+let tx=0;document.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
+document.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(d<-50)nx();if(d>50)pv()});
+function an(idx){const sl=SL[idx],dg=sl.querySelectorAll('.an'),tb=sl.querySelectorAll('.tb');dg.forEach(e=>e.classList.remove('v'));tb.forEach(e=>e.classList.remove('v'));let mx=0;dg.forEach(e=>{const d=parseInt(e.dataset.d||'0');if(d>mx)mx=d;setTimeout(()=>e.classList.add('v'),d)});const base=mx+450;let i=0;tb.forEach(e=>{setTimeout(()=>e.classList.add('v'),base+i*250);i++})}
+an(0);
+function toggleCat(cat){const h=document.querySelector('.CR[data-cat="'+cat+'"]'),r=document.querySelectorAll('tr[data-g="'+cat+'"]'),cl=h.classList.toggle('closed');r.forEach(x=>x.classList.toggle('TR-hide',cl))}
+function animLogo(){const el=document.getElementById('ctLogoBig');if(!el)return;el.style.transition='none';el.style.fontSize='220px';el.style.opacity='.08';el.style.transform='scale(1.8)';requestAnimationFrame(function(){requestAnimationFrame(function(){el.style.transition='all 2.5s cubic-bezier(0.22,0.61,0.36,1)';el.style.fontSize='160px';el.style.opacity='.03';el.style.transform='scale(1)'})})}
+</script>
+</body>
+</html>
